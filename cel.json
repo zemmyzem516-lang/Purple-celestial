@@ -1,0 +1,13 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Profile 1",
+      "replace_ids": [
+        17115829003
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\endla\\Downloads\\Fleasion\\inverted_purple.png"
+    }
+  ]
+}
